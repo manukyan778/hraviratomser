@@ -1,0 +1,633 @@
+ :root {
+  --bg-page: #f7f5f2;
+  --bg-card: #ffffff;
+  --text-main: #2d2926;
+  --text-muted: #6e665f;
+  --accent-gold: #c8a97e;
+  --accent-pill: #dfd2c0;
+  --border-light: #e6dfd5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Noto Sans Armenian", sans-serif;
+  background-color: #e9e5df;
+  color: var(--text-main);
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 460px;
+  background-color: var(--bg-page);
+  background-image: radial-gradient(circle at 20% 10%, rgba(200, 169, 126, 0.12), transparent 45%),
+    radial-gradient(circle at 85% 40%, rgba(200, 169, 126, 0.1), transparent 50%);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+  overflow-x: clip;
+  padding-bottom: 96px;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.35) 0%,
+    rgba(0, 0, 0, 0.2) 50%,
+    rgba(247, 245, 242, 0.95) 100%
+  );
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #ffffff;
+  padding: 24px;
+}
+
+.hero-subtitle {
+  font-size: 0.85rem;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+}
+
+.monogram {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 5rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 6px;
+  margin-bottom: 26px;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+.audio-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  background: rgba(0, 0, 0, 0.45);
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.audio-btn:hover {
+  transform: scale(1.06);
+  background: rgba(0, 0, 0, 0.65);
+}
+
+/* Բաժիններ */
+.section {
+  padding: 36px 24px;
+  text-align: center;
+}
+
+.script-title {
+  font-family: "Cormorant Garamond", "Noto Sans Armenian", serif;
+  font-size: 2.3rem;
+  font-weight: 500;
+  color: var(--accent-gold);
+  line-height: 1.25;
+  margin-bottom: 18px;
+}
+
+.lead-text {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.invite-highlight {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 28px;
+}
+
+/* Օրացույց */
+.calendar-box {
+  margin-bottom: 28px;
+}
+
+.script-month {
+  font-family: "Cormorant Garamond", "Noto Sans Armenian", serif;
+  font-size: 2rem;
+  font-weight: 500;
+  color: var(--accent-gold);
+  margin-bottom: 14px;
+}
+
+.weekdays,
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  align-items: center;
+
+
+span{
+  margin-top: 20px;
+}
+
+}
+
+.weekdays span {
+  font-size: 20px;
+  color: var(--accent-gold);
+  font-weight: 500;
+}
+
+.day {
+  position: relative;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: #8b837b;
+}
+
+.ring-badge {
+    position: absolute;
+    transform-origin: center;
+    animation: ring-badge 10s infinite linear;
+    top: -90%;
+}
+
+@keyframes ring-badge {
+    25% {
+        transform: rotate(100deg);
+    }
+
+    75% {
+        transform: rotate(-100deg);
+    }
+}
+/* Լուսանկարների զույգ */
+.photo-pair {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 14px;
+  align-items: start;
+  margin-top: 12px;
+}
+
+.photo-pair img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 0 60px #ebaf60;
+}
+
+.photo-tall {
+  height: 290px;
+}
+
+.line{
+ height: 2px;
+background: gray;
+width: 70%;
+box-shadow: 0 0 2px #ebaf60;
+margin: 0 auto;
+margin-top: 30px;
+}
+
+
+
+.photo-offset {
+  height: 210px;
+  margin-top: 44px;
+}
+
+/* Ծրագիր */
+.event-card {
+  margin-bottom: 36px;
+}
+
+.event-icon {
+  font-size:80px;
+  margin-bottom: 10px;
+}
+
+.event-name {
+  font-size: 0.95rem;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+  color: #5a524a;
+  margin-bottom: 6px;
+}
+ .event-time {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 60px;
+  color: var(--accent-gold);
+  margin-bottom: 4px;
+}
+
+.event-place {
+  font-family: "Cormorant Garamond", "Noto Sans Armenian", serif;
+  font-style: italic;
+  font-size: 40px;
+  color: var(--accent-gold);
+  margin-bottom: 14px;
+}
+
+.event-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.event-address {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.pill-btn,
+.submit-btn {
+  background-color: var(--accent-pill);
+  color: #4a4035;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 24px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.pill-btn:hover,
+.submit-btn:hover {
+  background-color: #d2c1aa;
+  transform: translateY(-1px);
+}
+
+/* RSVP */
+.rsvp-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.55;
+  margin-bottom: 24px;
+}
+
+.rsvp-form {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.radio-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 4px;
+  border: none;
+  border-bottom: 1px solid #b8aea2;
+  background: transparent;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--text-main);
+  outline: none;
+}
+
+.input-group input:focus {
+  border-bottom-color: var(--accent-gold);
+}
+
+.submit-btn {
+  align-self: center;
+  padding: 12px 32px;
+}
+
+.rsvp-status {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #2e6f40;
+  min-height: 20px;
+}
+
+/* Լողացող կոճակներ */
+.floating-actions {
+  position: fixed;
+  right: 16px;
+  bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 20;
+}
+
+.fab {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+.faq-fab {
+  background-color: #f48b66;
+  color: #ffffff;
+  font-size: 0.9rem;
+}
+
+.chat-fab {
+  background-color: #25d366;
+  color: #ffffff;
+  font-size: 1.4rem;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 30;
+}
+
+.modal[hidden] {
+  display: none;
+}
+
+.modal-card {
+  position: relative;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  max-width: 380px;
+  width: 100%;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.2);
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  border: none;
+  background: transparent;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.modal-card h3 {
+  margin-bottom: 14px;
+  font-size: 1.1rem;
+}
+
+.faq-item {
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+
+
+/* Scroll Reveal անիմացիաներ */
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Ձախից և աջից հայտնվելու տարբերակներ (նկարների զույգի համար) */
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: opacity 0.85s ease, transform 0.85s ease;
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(30px);
+  transition: opacity 0.85s ease 0.15s, transform 0.85s ease 0.15s;
+}
+
+.reveal-left.is-visible,
+.reveal-right.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Hero-ի սահուն հայտնվելը բացելիս */
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-content > * {
+  opacity: 0;
+  animation: heroFadeUp 4s ease forwards;
+}
+
+.hero-subtitle { animation-delay: 0.15s; }
+.monogram      { animation-delay: 0.35s; }
+.audio-btn     { animation-delay: 0.55s; }
+
+/* Մատանու և կոճակի թեթև պուլսացիա */
+@keyframes pulseSoft {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.12); }
+}
+
+
+
+/* Սահուն սքրոլ ամբողջ էջում */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Սահուն հայտնվել առանց դողալու */
+@keyframes monogramEntrance {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.monogram {
+  letter-spacing: 6px;
+  animation: monogramEntrance 4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+.monogram.is-clicked {
+  animation: none;
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1.05);
+  transition: transform 4s ease;
+}
+
+/* Նույն անիմացիայի ոճը մյուս տարրերի վրա սքրոլ անելիս */
+.ka-scroll-anim {
+  opacity: 0;
+  transform: scale(0.92) translateY(24px);
+  transition: opacity 5s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 5s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.ka-scroll-anim.is-visible {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+/* Հետհաշվարկի ժամանակացույց */
+.countdown-box {
+  margin: 24px auto 28px;
+  padding: 16px 12px;
+  border-top: 1px solid rgba(200, 169, 126, 0.35);
+  border-bottom: 1px solid rgba(200, 169, 126, 0.35);
+}
+
+.countdown-label {
+  font-size: 40px;
+  color: #6e665f;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.time-cell {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid #e6dfd5;
+  border-radius: 10px;
+  padding: 10px 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.time-cell span {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.65rem;
+  font-weight: 600;
+  color: #b59263;
+  line-height: 1.1;
+}
+
+.time-cell small {
+  font-size: 0.75rem;
+  color: #6e665f;
+  margin-top: 2px;
+}
+
+
+.img5{
+  width: 350px;
+  height: 500px;
+}
+
+.imgi{
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+
+width: 430px;
+height: 900px;
+background:whitesmoke;
+}
+
+.imgi1{
+  width: 400px;
+  height: 550px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

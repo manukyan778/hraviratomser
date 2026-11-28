@@ -1,0 +1,139 @@
+ <!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Հարսանյաց Հրավեր</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+Armenian:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Գլխավոր հատված (Hero) -->
+    <header class="hero">
+      <div class="hero-overlay"></div>
+      <img
+        src="1.jpg"
+        alt="Հարս ու փեսա"
+        class="hero-img"
+      />
+      <div class="hero-content">
+        <p class="hero-subtitle">ՀԱՐՍԱՆՅԱՑ ՀՐԱՎԵՐ</p>
+        <div class="monogram"> Կ &amp; Ա</div>
+        <button id="audioToggleBtn" class="audio-btn" aria-label="Երաժշտության նվագարկում/դադար">
+          <span id="audioIcon">▶</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Երաժշտություն (փոխարինիր քո .mp3 ֆայլի հղումով) -->
+    <audio id="bgMusic" loop preload="metadata">
+      <source src="1.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Հրավերի տեքստ և օրացույց -->
+    <section class="section invitation-section">
+      <h1 class="script-title">Բարեկամներ<br />և ընկերներ,</h1>
+      <p class="lead-text">
+        Մենք գտել ենք մեր հավերժական սերը և ուրախ կլինենք, եթե կիսեք մեզ հետ մեր լուսավոր օրը։
+      </p>
+      <p class="invite-highlight">Սիրով հրավիրում ենք Ձեզ մեր հարսանիքին։</p>
+
+      <div class="calendar-box">
+        <h2 class="script-month">Դեկտեմբեր</h2>
+        <div class="weekdays">
+          <span>Երկ</span>
+          <span>Երք</span>
+          <span>Չրք</span>
+          <span>Հնգ</span>
+          <span>Ուրբ</span>
+          <span>Շբթ</span>
+          <span>Կիր</span>
+        </div>
+        <div class="days" id="calendarDays">
+          <span class="day">14</span>
+          <span class="day">15</span>
+          <span class="day active-day" title="Հարսանիքի օրը">
+            <span class="ring-badge"><svg width="70px" height="70px" viewBox="0 0 1024 1024" class="icon"  version="1.1" xmlns="http://www.w3.org/2000/svg"><path d="M 511.147 961.813 c -50.4533 0 -99.3066 -9.91997 -145.387 -29.3333 c -44.48 -18.7733 -84.3733 -45.76 -118.72 -80 c -34.24 -34.24 -61.2267 -74.24 -80 -118.72 c -19.52 -46.08 -29.3333 -94.9331 -29.3333 -145.387 c 0 -50.4533 9.91997 -99.3066 29.3333 -145.387 c 18.7733 -44.48 45.76 -84.3733 80 -118.72 c 34.24 -34.24 74.24 -61.2267 118.72 -80 c 46.08 -19.52 94.9331 -29.3333 145.387 -29.3333 c 50.4533 0 99.3066 9.91997 145.387 29.3333 c 44.48 18.7733 84.3733 45.76 118.72 80 c 34.24 34.24 61.2267 74.24 80 118.72 c 19.52 46.08 29.3333 94.9331 29.3333 145.387 c 0 50.4533 -9.91997 99.3066 -29.3333 145.387 c -18.7733 44.48 -45.76 84.3733 -80 118.72 c -34.24 34.24 -74.24 61.2267 -118.72 80 c -46.08 19.4133 -94.9331 29.3333 -145.387 29.3333 Z m 0 -682.667 c -170.453 0 -309.227 138.667 -309.227 309.227 s 138.667 309.227 309.227 309.227 s 309.227 -138.667 309.227 -309.227 s -138.667 -309.227 -309.227 -309.227 Z" fill="#ffd778" /><path d="M 294.507 188.16 c 0 -67.9467 55.04 -122.987 122.987 -122.987 c 37.5467 0 71.1467 16.8533 93.6533 43.3067 c 22.6133 -26.4533 56.2133 -43.3067 93.6533 -43.3067 c 67.9467 0 122.987 55.04 122.987 122.987 c 0 35.6267 -16.4267 65.4933 -39.4667 90.24 L 510.72 449.28 L 336 280.32 c -22.1867 -23.1467 -41.4933 -55.4667 -41.4933 -92.16 Z" fill="#d1525c" /><path d="M 510.72 449.28 L 336 280.32 c -22.1867 -23.1467 -41.4933 -55.4667 -41.4933 -92.16 c 0 -67.9467 55.04 -122.987 122.987 -122.987 c 37.5467 0 71.1467 16.8533 93.6533 43.3067 l -0.426667 340.8 Z" fill="#db6574" /></svg></span>16
+          </span>
+          <span class="day">17</span>
+          <span class="day">18</span>
+          <span class="day">19</span>
+          <span class="day">20</span>
+        </div>
+      </div>
+
+      <!-- Լուսանկարներ -->
+      <div class="photo-pair">
+        <img src="2.jpg"alt="Զույգը ծովափին"class="photo-tall"/>
+        <img src="3.jpg" alt="Ամուսնական մատանիներ"class="photo-offset"/>
+      </div>
+    </section>
+
+    <!-- Օրվա ծրագիրը -->
+    <section class="section schedule-section">
+      <h2 class="script-title">~~ Օրվա ծրագիրը ~~</h2>
+      <div class="line"></div>
+            <div class="event-card">
+        <p class="event-time">12:00</p>
+        <p class="event-place italic-venue">Հարսիկի տուն</p>
+        <div class="line"></div>
+      </div>
+          <div class="event-card">
+        <p class="event-time">13:00</p>
+        <p class="event-place italic-venue">Փեսայի տուն</p>
+        <div class="line"></div>
+      </div>
+
+      <div class="event-card">
+        <div class="event-icon">⛪</div>
+        <h3 class="event-name">ՊՍԱԿԱԴՐՈՒԹՅՈՒՆ</h3>
+        <p class="event-time">15:10</p>
+        <p class="event-place">Էջմիածնի Սուրբ Հռիփսիմե եկեղեցի</p>
+        <div class="line"></div>
+
+      </div>
+
+      <div class="event-card">
+        <div class="event-icon">🥂</div>
+ <h3 class="event-name">ՀԱՐՍԱՆՅԱՑ ՀԱՆԴԻՍՈՒԹՅՈՒՆ</h3>
+        <p class="event-time">18:00</p>
+        <p class="event-place italic-venue">Նոր Դվին</p>
+        <div class="line"></div>
+      </div>
+    </section>
+
+<div class="imgi">
+  <div class="imgi1">
+    <img src="5.png" alt="" class="img5">
+    </div>
+    <div class="countdown-box" id="countdownBox" data-target="2026-12-16T15:00:00">
+  <p class="countdown-label">Հարսանիքին մնաց</p>
+  <div class="countdown-grid">
+    <div class="time-cell">
+      <span id="cdDays">00</span>
+      <small>Օր</small>
+    </div>
+    <div class="time-cell">
+      <span id="cdHours">00</span>
+      <small>Ժամ</small>
+    </div>
+    <div class="time-cell">
+      <span id="cdMinutes">00</span>
+      <small>Րոպե</small>
+    </div>
+    <div class="time-cell">
+      <span id="cdSeconds">00</span>
+      <small>Վրկ</small>
+    </div>
+  </div>
+</div>
+</div>
+<!-- Հետհաշվարկի ժամանակացույց -->
+
+
+  <script src="script.js"></script>
+</body>
+</html>
