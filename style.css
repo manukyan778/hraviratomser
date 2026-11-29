@@ -260,7 +260,7 @@ margin-top: 30px;
 .event-place {
   font-family: "Cormorant Garamond", "Noto Sans Armenian", serif;
   font-style: italic;
-  font-size: 40px;
+  font-size: 30px;
   color: var(--accent-gold);
   margin-bottom: 14px;
 }
@@ -570,7 +570,7 @@ html {
 }
 
 .countdown-label {
-  font-size: 40px;
+  font-size: 30px;
   color: #6e665f;
   margin-bottom: 12px;
   text-align: center;
