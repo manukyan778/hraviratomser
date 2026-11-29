@@ -613,12 +613,11 @@ html {
 }
 
 .imgi{
-display: flex;
+  display: flex;
 justify-content: center;
 align-items: center;
 flex-direction: column;
-
-width: 430px;
+width: 460px;
 height: 900px;
 background:whitesmoke;
 }
